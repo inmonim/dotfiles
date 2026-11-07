@@ -68,3 +68,8 @@ if command -v fzf >/dev/null 2>&1; then
   # Support modern fzf init
   source <(fzf --zsh) 2>/dev/null || source /usr/share/doc/fzf/examples/key-bindings.zsh 2>/dev/null
 fi
+
+# Kubernetes shorthand alias
+alias k="kubectl"
+export COLORTERM=truecolor
+export LANG=C.UTF-
