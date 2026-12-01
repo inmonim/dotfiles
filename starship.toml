@@ -4,10 +4,16 @@
 # Append a newline at the start of the prompt
 add_newline = true
 
-# Use custom symbols
-[character]
-success_symbol = "[➜](bold green)"
-error_symbol = "[➜](bold red)"
+# Show user@host automatically when connected over SSH
+[username]
+show_always = false
+style_user = "bold yellow"
+format = "[$user]($style)@"
+
+[hostname]
+ssh_only = true
+style = "bold yellow"
+format = "[$hostname]($style) "
 
 [directory]
 truncation_length = 3
@@ -30,6 +36,20 @@ staged = "+"
 renamed = "»"
 deleted = "✘"
 
+[docker_context]
+symbol = "🐳 "
+only_with_files = true
+
+[memory_usage]
+disabled = false
+threshold = 80
+style = "bold dimmed red"
+format = "RAM [$ram_pct]($style) "
+
 [cmd_duration]
 min_time = 2_000
 format = "took [$duration](bold yellow) "
+
+[character]
+success_symbol = "[➜](bold green)"
+error_symbol = "[➜](bold red)"
